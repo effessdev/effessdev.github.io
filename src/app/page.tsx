@@ -40,6 +40,18 @@ const categories = await loadHome([
     ],
   },
   {
+    name: "Useful tools",
+    description: "Some simple but useful tools I made for myself.",
+    repos: [
+      {
+        name: "whoflow",
+      },
+      {
+        name: "readme-img-border",
+      },
+    ],
+  },
+  {
     name: "Everything else",
     description: "Click the following links to find my other projects.",
     repos: [
