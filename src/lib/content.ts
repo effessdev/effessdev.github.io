@@ -54,43 +54,46 @@ type RepoMeta = {
  */
 async function fetchOwnerRepos(owner: string): Promise<Map<string, RepoMeta>> {
   const byName = new Map<string, RepoMeta>();
-  try {
-    for (let page = 1; ; page++) {
-      const res = await fetch(
-        `https://api.github.com/users/${owner}/repos?per_page=100&page=${page}`,
-        {
-          headers: {
-            "User-Agent": "effessdev.github.io",
-            Accept: "application/vnd.github+json",
-          },
-          // Static export has no runtime to re-fetch, so `cache: "no-store"` would
-          // break the build. `force-cache` reuses the response from the persisted
-          // fetch cache (see deploy.yml) instead of pinging GitHub on every build —
-          // so a deploy only hits the API when that cache is cold or has rolled
-          // over, which is far less often than one call per deploy.
-          cache: "force-cache",
+  for (let page = 1; ; page++) {
+    const res = await fetch(
+      `https://api.github.com/users/${owner}/repos?per_page=100&page=${page}`,
+      {
+        headers: {
+          "User-Agent": "effessdev.github.io",
+          Accept: "application/vnd.github+json",
         },
+        // Static export has no runtime to re-fetch, so `cache: "no-store"` would
+        // break the build. `force-cache` reuses the response from the persisted
+        // fetch cache (see deploy.yml) instead of pinging GitHub on every build —
+        // so a deploy only hits the API when that cache is cold or has rolled
+        // over, which is far less often than one call per deploy.
+        cache: "force-cache",
+      },
+    );
+    if (!res.ok) {
+      throw new Error(
+        `Failed to fetch GitHub repos for ${owner}: ${res.status} ${res.statusText}`,
       );
-      if (!res.ok) break;
-      const data = (await res.json()) as unknown[];
-      if (!Array.isArray(data) || data.length === 0) break;
-      for (const item of data as Record<string, unknown>[]) {
-        const name = typeof item.name === "string" ? item.name : undefined;
-        if (!name) continue;
-        byName.set(name.toLowerCase(), {
-          description:
-            typeof item.description === "string" ? item.description : "",
-          language: (item.language as string | null) ?? undefined,
-          stars:
-            typeof item.stargazers_count === "number"
-              ? item.stargazers_count
-              : undefined,
-        });
-      }
-      if (data.length < 100) break;
     }
-  } catch {
-    // Return whatever we managed to collect; missing repos keep their curated text.
+    const data: unknown = await res.json();
+    if (!Array.isArray(data)) {
+      throw new Error(`Invalid GitHub repos response for ${owner}`);
+    }
+    if (data.length === 0) break;
+    for (const item of data as Record<string, unknown>[]) {
+      const name = typeof item.name === "string" ? item.name : undefined;
+      if (!name) continue;
+      byName.set(name.toLowerCase(), {
+        description:
+          typeof item.description === "string" ? item.description : "",
+        language: (item.language as string | null) ?? undefined,
+        stars:
+          typeof item.stargazers_count === "number"
+            ? item.stargazers_count
+            : undefined,
+      });
+    }
+    if (data.length < 100) break;
   }
   return byName;
 }
