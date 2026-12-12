@@ -10,6 +10,14 @@ export const metadata: Metadata = {
   title: "EffessDev | Personal Website",
 };
 
+const lastUpdated = new Intl.DateTimeFormat("en-US", {
+  dateStyle: "long",
+  timeStyle: "short",
+  timeZone: "Asia/Kolkata",
+}).format(
+  new Date(process.env.WEBSITE_LAST_UPDATED ?? new Date().toISOString()),
+);
+
 const categories = await loadHome([
   {
     name: "Embedded Systems",
@@ -106,16 +114,7 @@ export default async function Home() {
             </div>
 
             <p className="mt-4 text-sm text-muted-foreground">
-              This site is open source.{" "}
-              <a
-                href="https://github.com/effessdev/effessdev.github.io"
-                target="_blank"
-                rel="noreferrer"
-                className="font-medium text-primary underline-offset-4 hover:underline"
-              >
-                Click here
-              </a>{" "}
-              to view the GitHub repository.
+              Website last updated on {lastUpdated} IST.
             </p>
           </div>
 

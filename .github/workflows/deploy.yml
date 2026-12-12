@@ -36,7 +36,7 @@ jobs:
         run: npm ci
 
       - name: Build project
-        run: npm run build
+        run: WEBSITE_LAST_UPDATED="$(date -u +'%Y-%m-%dT%H:%M:%SZ')" npm run build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
