@@ -123,6 +123,17 @@ export default async function Home() {
           </div>
         </div>
       </section>
+      <aside className="border-b px-4 py-1 text-center text-xs text-muted-foreground">
+        Advertisement: Turn free chatbots into agents with{" "}
+        <a
+          href="https://github.com/effessdev/reptclip"
+          target="_blank"
+          rel="noreferrer"
+          className="font-medium text-primary underline-offset-4 hover:underline"
+        >
+          ReptClip
+        </a>
+      </aside>
       <div id="content" />
       <div className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <article className="space-y-14">
