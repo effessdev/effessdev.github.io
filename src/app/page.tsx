@@ -27,7 +27,7 @@ const categories = await loadHome([
   {
     name: "Software Engineering",
     description: "My top projects related to software engineering.",
-    repos: [{ name: "reptclip" }, { name: "GiffyPy" }],
+    repos: [{ name: "reptclip" }, { name: "GiffyPlus" }],
   },
   {
     name: "Web & Game Development",
