@@ -1,0 +1,7 @@
+[project]
+site_name = "effessdev"
+site_url = "https://effessdev.github.io"
+
+[project.theme]
+favicon = "images/favicon.ico"
+logo = "images/favicon.svg"
