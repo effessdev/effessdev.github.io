@@ -3,7 +3,12 @@ site_name = "EffessDev"
 site_description = "Personal website of Faseeh Zaman F S (EffessDev)"
 site_url = "https://effessdev.github.io"
 
-nav = [{ Home = "index.md" }, { "Good stuff" = "good-stuff.md" }]
+nav = [
+    { "Home" = "index.md" },
+    { "Useful stuff" = "projects/use.md" },
+    { "Big stuff" = "projects/skull.md" },
+    { "Hire" = "hire.md" },
+]
 
 [project.theme]
 favicon = "images/favicon.ico"

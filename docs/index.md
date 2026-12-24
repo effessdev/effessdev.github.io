@@ -6,6 +6,10 @@ I am _Faseeh Zaman F S_. I build apps, games, and websites, and program MCUs and
 - [DEV.to](https://dev.to/effessdev)
 - [LinkedIn](https://www.linkedin.com/in/effessdev/)
 
-## Link farm 🌽
+## So, who are you? 🤔
 
-[1](https://github.com/effessdev/reptclip) [2](https://effessdev.github.io/reptclip) [3](https://effessdev.itch.io/the-stellar-expedition) [4](https://github.com/effessdev/GiffyPlus) [5](https://github.com/effessdev/esp-idf) [6](https://mmorganized.vercel.app)
+I came here to
+
+- [have fun or find something useful](./projects/use.md)
+- [checkout your biggest projects](./projects/skill.md)
+- [hire you](./hire.md)
