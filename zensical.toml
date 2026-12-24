@@ -2,6 +2,7 @@
 site_name = "EffessDev"
 site_description = "Personal website of Faseeh Zaman F S (EffessDev)"
 site_url = "https://effessdev.github.io"
+extra_javascript = ["javascripts/analytics.js"]
 
 nav = [
     { "Home" = "index.md" },
