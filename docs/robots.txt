@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://effessdev.github.io/sitemap.xml
 Sitemap: https://effessdev.github.io/esp-idf/sitemap.xml
+Sitemap: https://effessdev.github.io/reptclip/sitemap.xml
