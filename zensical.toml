@@ -5,15 +5,20 @@ site_url = "https://effessdev.github.io"
 
 nav = [
     { "Home" = "index.md" },
-    { "Useful stuff" = "projects/use.md" },
-    { "Big stuff" = "projects/skull.md" },
+    { "Projects" = "projects.md" },
+    { "Skills" = "skills.md" },
     { "Hire" = "hire.md" },
 ]
 
 [project.theme]
 favicon = "images/favicon.ico"
 logo = "images/favicon.svg"
-features = ["navigation.footer"]
+features = [
+    "navigation.footer",
+    "navigation.instant",
+    "navigation.instant.prefetch",
+    "navigation.instant.progress",
+]
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme)"

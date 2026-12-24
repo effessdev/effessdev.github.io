@@ -1,5 +1,7 @@
 # Useful stuff
 
+My useful projects.
+
 ## [ReptClip](https://github.com/effessdev/reptclip) 🦎
 
 A VS Code extension to turn free chatbots into AI agents. [Read the docs](https://effessdev.github.io/reptclip)
