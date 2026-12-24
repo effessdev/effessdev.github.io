@@ -1,7 +1,0 @@
-include = ["AGENTS.md", "package.json"]
-exclude = []
-
-[[presets]]
-name = "writing"
-include = ["AGENTS.md"]
-exclude = ["package.json"]
