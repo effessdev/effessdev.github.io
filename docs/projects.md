@@ -22,7 +22,7 @@ A free, ad-free, open-source embedded systems course targeting the ESP-IDF frame
 
 An AI-powered memory capture and recall app. Limited free credits for new users!
 
-# More stuff
+## Other projects
 
 Obviously, I cannot list everything here.
 
