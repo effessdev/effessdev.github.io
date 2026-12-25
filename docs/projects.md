@@ -1,4 +1,4 @@
-# Useful stuff
+# Projects
 
 My useful projects.
 
