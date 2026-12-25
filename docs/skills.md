@@ -1,3 +1,3 @@
 # My skills
 
-I am working on my skills.
+I am working on my skills. Hang tight!
