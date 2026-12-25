@@ -3,6 +3,8 @@ site_name = "EffessDev"
 site_description = "Personal website of Faseeh Zaman F S (EffessDev)"
 site_url = "https://effessdev.github.io"
 extra_javascript = ["javascripts/analytics.js"]
+repo_url = "https://github.com/effessdev/reptclip"
+copyright = "Copyright © 2026 Faseeh Zaman F S"
 
 nav = [
     { "Home" = "index.md" },
@@ -46,3 +48,31 @@ primary = "indigo"
 accent = "blue"
 toggle.icon = "material/brightness-4"
 toggle.name = "Switch to system preference"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/effessdev"
+name = "GitHub"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://www.linkedin.com/in/effessdev/"
+name = "LinkedIn"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/dev"
+link = "https://dev.to/effessdev"
+name = "DEV Community"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/itch-io"
+link = "https://itch.io/profile/effessdev"
+name = "itch.io"
+
+[[project.extra.social]]
+icon = "fontawesome/solid/paper-plane"
+link = "mailto:effessdev@gmail.com>"
+name = "Email"
+
+[project.extra]
+generator = false
