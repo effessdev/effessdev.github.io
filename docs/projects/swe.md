@@ -56,24 +56,6 @@ A closed terrarium simulation that I vibe coded with Sonnet 5 using Pygame (Comm
 
 ## Old experimental projects
 
-When I started out, I used Pygame, SFML, Bootstrap, Tkinter, Electron, etc. These are some related projects:
-
-- [nextjs-example](https://github.com/effessdev/nextjs-example)
-- [trigonometric-visualizer](https://github.com/effessdev/trigonometric-visualizer)
-- [workout-timer](https://github.com/effessdev/workout-timer)
-- [findmygym-nextjs](https://github.com/effessdev/findmygym)
-- [nextjs-express-chatrooms](https://github.com/effessdev/nextjs-express-chatrooms)
-- [shoop-bootstrap](https://github.com/effessdev/shoop)
-- [express-postgres-auth-template](https://github.com/effessdev/express-postgres-auth-template)
-- [tkinter-file-encrypter](https://github.com/effessdev/file-encrypter)
-- [calc-electron](https://github.com/effessdev/calc)
-- [recall-words-python-flask](https://github.com/effessdev/recall-words)
-- [tkinter-charmap](https://github.com/effessdev/charmap)
-- [dot-dash-pygame](https://github.com/effessdev/dot-dash)
-- [dot-smash-cpp-sfml](https://github.com/effessdev/dot-smash)
-
-## More
-
-If something is missing, you may find it here:
+When I started out, I used Next.js, Express.js, Pygame, SFML, Bootstrap, Flask, Tkinter, Electron, etc. You can find them here:
 
 - [My repositories](https://github.com/effessdev?tab=repositories)
