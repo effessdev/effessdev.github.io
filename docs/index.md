@@ -10,6 +10,6 @@ I am _Faseeh Zaman F S_. I build apps, games, and websites, and program MCUs and
 
 I came here to
 
-- [check out your projects](./projects/use.md)
-- [evaluate your skills](./projects/skill.md)
+- [check out your projects](./projects.md)
+- [evaluate your skills](./skills.md)
 - [hire you](./hire.md)
