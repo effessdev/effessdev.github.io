@@ -9,7 +9,7 @@ copyright = "Copyright © 2026 Faseeh Zaman F S"
 nav = [
     { "Home" = "index.md" },
     { "Projects" = [
-        "projects/index.md",
+        { "Overview" = "projects/index.md" },
         { "SWE" = "projects/swe.md" },
         { "Embedded" = "projects/embedded.md" },
         { "GameDev" = "projects/gamedev.md" },
@@ -22,6 +22,7 @@ nav = [
 favicon = "images/favicon.ico"
 logo = "images/favicon.svg"
 features = [
+    "navigation.expand",
     "navigation.footer",
     "navigation.instant",
     "navigation.instant.prefetch",

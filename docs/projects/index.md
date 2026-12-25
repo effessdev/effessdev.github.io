@@ -1,4 +1,4 @@
-# Projects
+# Projects overview
 
 I build apps, games, full-stack websites, embedded systems, VS Code extensions, and more.
 
