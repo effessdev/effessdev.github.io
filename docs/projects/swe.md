@@ -8,7 +8,7 @@ A VS Code extension to turn free chatbots into AI agents.
 
 [Repo](https://github.com/effessdev/reptclip) | [Docs](https://effessdev.github.io/reptclip)
 
-Currently my biggest project in terms of LOC. It has got the most stars, forks, users, contributions, etc. [pipxclip](https://github.com/effessdev/pipxclip) is superseded by ReptClip.
+Currently my biggest project in terms of LOC. It has got the most stars, forks, users, contributors, etc. [pipxclip](https://github.com/effessdev/pipxclip) is superseded by ReptClip.
 
 ## GiffyPlus
 
@@ -24,7 +24,7 @@ A GUI app made with C++ and Dear ImGui to backup github repositories.
 
 [Repo](https://github.com/effessdev/ghsync)
 
-Initially started as a CLI tool ([ghsync-cli](https://github.com/effessdev/ghsync-cli)). Then I rebuilt it with Electron ([ghsync-electron](https://github.com/effessdev/ghsync-electron)). But the binary was so large, so I had to rebuild it with Python and Custom Tkinter.
+Initially started as a CLI tool ([ghsync-cli](https://github.com/effessdev/ghsync-cli)). Then I rebuilt it with Electron ([ghsync-electron](https://github.com/effessdev/ghsync-electron)). But the binary was so large, so I had to rebuild it with Python and Custom Tkinter (luckily, Claude got really good by that time and I was able to do it in one prompt 🤯).
 
 I am rebuilding it with C++ and Dear ImGui (mostly for fun).
 
@@ -55,6 +55,8 @@ A closed terrarium simulation that I vibe coded with Sonnet 5 using Pygame (Comm
 [Repo](https://github.com/effessdev/terrarium)
 
 ## Old experimental projects
+
+When I started out, I used Pygame, SFML, Bootstrap, Tkinter, Electron, etc. These are some related projects:
 
 - [nextjs-example](https://github.com/effessdev/nextjs-example)
 - [trigonometric-visualizer](https://github.com/effessdev/trigonometric-visualizer)
