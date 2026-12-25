@@ -6,7 +6,12 @@ extra_javascript = ["javascripts/analytics.js"]
 
 nav = [
     { "Home" = "index.md" },
-    { "Projects" = "projects.md" },
+    { "Projects" = [
+        "projects/index.md",
+        { "SWE" = "projects/swe.md" },
+        { "Embedded" = "projects/embedded.md" },
+        { "GameDev" = "projects/gamedev.md" },
+    ] },
     { "Skills" = "skills.md" },
     { "Hire" = "hire.md" },
 ]
