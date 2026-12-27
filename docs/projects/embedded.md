@@ -10,9 +10,17 @@ A free, ad-free, open-source embedded systems course targeting the ESP-IDF frame
 
 ## ESP-IDF protocols dashboard
 
-This project is not done yet. My plan is to make my ESP32 log (cleanly) whatever data that is sent by my STM32 to it in a website hosted in LAN, categorised.
+This project is not complete yet. My plan is to make the ESP32 recieve data from the STM32 in different wired protocols, host a website in my home Wi-Fi network, and broadcast the data to the clients using websockets. I am using ESP-IDF and STM32Cube.
 
-[Repo](https://github.com/effessdev/esp-idf-protocols-dashboard)
+[ESP32 repo](https://github.com/effessdev/esp-idf-protocols-dashboard) | [STM32 repo](https://github.com/effessdev/stm32-protocols)
+
+Protocols in the list:
+
+- UART
+- SPI
+- I2C
+- CAN
+- I2S
 
 ## idfsam
 
