@@ -72,7 +72,7 @@ name = "itch.io"
 
 [[project.extra.social]]
 icon = "fontawesome/solid/paper-plane"
-link = "mailto:effessdev@gmail.com>"
+link = "mailto:effessdev@gmail.com"
 name = "Email"
 
 [project.extra]
