@@ -56,6 +56,6 @@ A closed terrarium simulation that I vibe coded with Sonnet 5 using Pygame (Comm
 
 ## Old experimental projects
 
-When I started out, I used Next.js, Express.js, Pygame, SFML, Bootstrap, Flask, Tkinter, Electron, etc. You can find them here:
+When I started out, I used Next.js, Express.js, Pygame, SFML, Bootstrap, Flask, Tkinter, Electron, etc. You may find them here:
 
-- [My repositories](https://github.com/effessdev?tab=repositories)
+[My repositories](https://github.com/effessdev?tab=repositories)

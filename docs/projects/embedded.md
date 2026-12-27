@@ -42,7 +42,6 @@ An LED device made with ESP32 and ESP-IDF. It can be wirelessly controlled using
 
 ## More
 
-Obviously, I cannot list everything here.
+If something is missing, you may find it here:
 
-- [My repositories](https://github.com/effessdev?tab=repositories)
-- [My games](https://effessdev.itch.io)
+[My repositories](https://github.com/effessdev?tab=repositories)
