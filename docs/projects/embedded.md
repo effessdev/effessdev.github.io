@@ -20,6 +20,12 @@ I took the SAM source code for TTS. Then I used my ESP32's DAC to play the gener
 
 [Repo](https://github.com/effessdev/idfsam)
 
+## SimulCar
+
+A Bluetooth-controlled toy car that runs a physics model of a regular sized car underneath. So you get the feel of driving a larger car. I had to abandon the project because the motors turned out to be quite expensive 😢
+
+[Repo](https://github.com/effessdev/simulcar) | [Controller](https://effessdev.github.io/simulcar/controller.html)
+
 ## Smart LED
 
 An LED device made with ESP32 and ESP-IDF. It can be wirelessly controlled using your phone via BLE (brightness with PWM, blink pattern) and updates over the air by connecting to your home Wi-Fi network. Also logs data to a public MQTT broker.
