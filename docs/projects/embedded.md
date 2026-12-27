@@ -24,13 +24,13 @@ Protocols in the list:
 
 ## idfsam
 
-I took the SAM source code for TTS. Then I used my ESP32's DAC to play the generated text in a speaker with a small amp.
+I took the SAM source code for TTS. Then I used my ESP32's DAC to play the generated text in a speaker with a small amp. Made with ESP-IDF.
 
 [Repo](https://github.com/effessdev/idfsam)
 
 ## SimulCar
 
-A Bluetooth-controlled toy car that runs a physics model of a regular sized car underneath. So you get the feel of driving a larger car. I had to abandon the project because the motors turned out to be quite expensive 😢
+A Bluetooth-controlled toy car that runs a physics model of a regular sized car underneath, so you get the feel of driving a larger car. Made with ESP32, ESP-IDF, and BLE was used for communication. I had to abandon the project because the motors turned out to be quite expensive 😢
 
 [Repo](https://github.com/effessdev/simulcar) | [Controller](https://effessdev.github.io/simulcar/controller.html)
 
