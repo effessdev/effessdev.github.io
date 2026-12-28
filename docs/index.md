@@ -1,10 +1,6 @@
 # Hi there 👋
 
-I am _Faseeh Zaman F S_. I build apps, games, and websites, and program MCUs and IoT devices.
-
-- [GitHub profile](https://github.com/effessdev)
-- [DEV.to](https://dev.to/effessdev)
-- [LinkedIn](https://www.linkedin.com/in/effessdev/)
+I am EffessDev. I build apps, games, and websites, and program MCUs and IoT devices.
 
 ## So, who are you? 🤔
 
