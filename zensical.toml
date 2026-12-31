@@ -7,16 +7,21 @@ repo_url = "https://github.com/effessdev/reptclip"
 copyright = "Copyright © 2026 Faseeh Zaman F S"
 
 nav = [
-    { "Home" = "index.md" },
-    { "Projects" = [
-        { "Overview" = "projects/index.md" },
-        { "SWE" = "projects/swe.md" },
-        { "Embedded" = "projects/embedded.md" },
-        { "GameDev" = "projects/gamedev.md" },
+    { "About Me" = [
+        { "Home" = "index.md" },
+        { "Projects" = [
+            { "Overview" = "projects/index.md" },
+            { "SWE" = "projects/swe.md" },
+            { "Embedded" = "projects/embedded.md" },
+            { "GameDev" = "projects/gamedev.md" },
+        ] },
+        { "Skills" = "skills.md" },
+        { "Hire" = "hire.md" },
     ] },
-    { "Skills" = "skills.md" },
-    { "Hire" = "hire.md" },
+    { "Embedded Reference" = "embedded/" },
 ]
+
+[project.plugins.literate-nav]
 
 [project.theme]
 favicon = "images/favicon.ico"
@@ -27,6 +32,7 @@ features = [
     "navigation.instant",
     "navigation.instant.prefetch",
     "navigation.instant.progress",
+    "navigation.tabs",
 ]
 
 [[project.theme.palette]]
