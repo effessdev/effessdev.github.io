@@ -3,10 +3,10 @@
 ## Embedded
 
 - **Frameworks:** ESP-IDF (primary), STM32Cube, Arduino Core
-- **Languages:** C/C++ (primary), Python, TypeScript, etc.
+- **Languages:** C/C++ (primary), Python, etc.
 - **Microcontrollers:** ESP32 (primary), STM32, Arduino
 - **RTOS:** FreeRTOS
-- **Others:** Wi-Fi, BLE, OTA, UART and other wired protocols
+- **Others:** Wi-Fi, BLE, OTA, UART and other wired protocols, etc.
 
 ## SWE
 
