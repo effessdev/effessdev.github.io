@@ -6,7 +6,7 @@
 - **Languages:** C/C++ (primary), Python, TypeScript, etc.
 - **Microcontrollers:** ESP32 (primary), STM32, Arduino
 - **RTOS:** FreeRTOS
-- **Others:** Wi-Fi, BLE, UART and other wired protocols
+- **Others:** Wi-Fi, BLE, OTA, UART and other wired protocols
 
 ## SWE
 
