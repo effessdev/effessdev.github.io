@@ -8,35 +8,27 @@ A free, ad-free, open-source embedded systems course targeting the ESP-IDF frame
 
 [Site](https://effessdev.github.io/esp-idf) | [Repo](https://github.com/effessdev/esp-idf)
 
-## ESP-IDF protocols dashboard
+## ESP-IDF UART Terminal
 
-This project is not complete yet. My plan is to make the ESP32 recieve data from the STM32 in different wired protocols, host a website in my home Wi-Fi network, and broadcast the data to the clients using websockets. I am using ESP-IDF and STM32Cube.
+A browser-based terminal for talking to any microcontroller over UART, bridged through the ESP32's Wi-Fi and WebSocket connection.
 
-[ESP32 repo](https://github.com/effessdev/esp-idf-protocols-dashboard) | [STM32 repo](https://github.com/effessdev/stm32-protocols)
-
-Protocols in the list:
-
-- UART
-- SPI
-- I2C
-- CAN
-- I2S
+[Repo](https://github.com/effessdev/esp-idf-uart-terminal)
 
 ## idfsam
 
-I took the SAM source code for TTS. Then I used my ESP32's DAC to play the generated text in a speaker with a small amp. Made with ESP-IDF.
+A text-to-speech implementation built with ESP-IDF that ports the SAM (Software Automatic Mouth) engine to the ESP32. Synthesized audio is output via the onboard DAC, amplified by a PAM8403 module, and driven through a 0.5W speaker.
 
 [Repo](https://github.com/effessdev/idfsam)
 
 ## SimulCar
 
-A Bluetooth-controlled toy car that runs a physics model of a regular sized car underneath, so you get the feel of driving a larger car. Made with ESP32, ESP-IDF, and BLE was used for communication. I had to abandon the project because the motors turned out to be quite expensive 😢
+A BLE-controlled toy car that runs a physics model of a regular-sized car underneath, so you get the feel of driving a larger car. Made with ESP32 and ESP-IDF. I got the simulation and controller working correctly; wiring the motors and building the body were remaining. However, I had to abandon the project because the motors I was looking for turned out to be quite expensive. 😢
 
 [Repo](https://github.com/effessdev/simulcar) | [Controller](https://effessdev.github.io/simulcar/controller.html)
 
 ## Smart LED
 
-An LED device made with ESP32 and ESP-IDF. It can be wirelessly controlled using your phone via BLE (brightness with PWM, blink pattern) and updates over the air by connecting to your home Wi-Fi network. Also logs data to a public MQTT broker.
+An ESP-IDF-based ESP32 LED controller supporting BLE phone control (PWM brightness and blink patterns), Wi-Fi OTA updates, and telemetry logging to a public MQTT broker.
 
 [Repo](https://github.com/effessdev/smart-led)
 
